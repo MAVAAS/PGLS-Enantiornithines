@@ -1,0 +1,337 @@
+#NEXUS
+[written Tue Dec 30 23:53:15 EST 2025 by Mesquite  version 4.02 (build 1109) at SENA/10.221.159.68]
+
+BEGIN TAXA;
+	TITLE Taxa;
+	DIMENSIONS NTAX=71;
+	TAXLABELS
+		'Anas_crecca' 'Rallus_aquaticus' 'Alcedo_atthis' 'Aegotheles_cristatus' 'Mareca_strepera' 'Accipiter_gentilis' 'Aechmophorus_clarkii' 'Aegolius_funereus' 'Platalea_ajaja' 'Aquila_chrysaetos' 'Asio_otus' 'Aythya_collaris' 'Bubo_virginianus' 'Caprimulgus_carolinensis ' 'Coracias_garrulus ' 'Cygnus_olor ' 'Columba_rupestris ' 'Cacatua_alba ' 'Centropus_milo ' 'Charadrius_dubius ' 'Chordeiles_minor ' 'Chlidonias_niger ' 'Circus_aeruginosus ' 'Crinifer_concolor ' 'Corvus_corax ' 'Coturnix_coturnix ' 'Dacelo_novaeguineae ' 'Ducula_rubricera ' 'Eolophus_roseicapillus ' 'Egretta_sacra ' 'Emberiza_schoeniclus ' 'Eudyptula_minor ' 'Falco_peregrinus ' 'Fregata_minor  ' 'Fulmarus_glacialoides ' 'Gavia_adamsii ' 'Gallicrex_cinerea ' 'Grus_canadensis ' 'Himantopus_himantopus ' 'Haliaeetus_leucocephalus ' 'Ixobrychus_eurhythmus ' 'Larus_argentatus ' 'Merops_apiaster ' 'Mergus_merganser ' 'Megapodius_freycinet ' 'Meleagris_gallopavo ' 'Oxyura_jamaicensis ' 'Podargus_strigoides ' 'Pandion_haliaetus ' 'Pelecanus_erythrorhynchus ' 'Perdix_perdix ' 'Pelecanoides_urinatrix ' 'Diomedea_immutabilis ' 'Phalacrocorax_olivaceus ' 'Plegadis_chihi ' 'Porphyrio_porphyrio ' 'Puffinus_pacificus ' 'Pygoscelis_antarctica ' 'Rynchops_niger ' 'Thalasseus_maximus ' 'Strix_occidentalis ' 'Stercorarius_pomarinus ' 'Tetrao_parvirostris ' 'Tyto_alba ' 'Tyrannus_tyrannus ' 'Vanellus_vanellus ' 'Brachyramphus_hypoleucos ' 'Fratercula_corniculata ' 'Uria_aalge ' 'Concornis_lacustris_MCCM_LH_1184 ' 'Enantiornithine_IVPP_V_17968 ' 
+	;
+
+END;
+
+
+BEGIN TREES[!'This  "temporary" tree block was written by Mesquite to hold the modified tree being edited in a tree window.'];
+	Title Temp1799.1767126160992.5204562308716573957;
+	ID 019b72c0c64f14;
+	LINK Taxa = Taxa;
+	TRANSLATE
+[0] 		1 'Anas_crecca',
+[1] 		2 'Rallus_aquaticus',
+[2] 		3 'Alcedo_atthis',
+[3] 		4 'Aegotheles_cristatus',
+[4] 		5 'Mareca_strepera',
+[5] 		6 'Accipiter_gentilis',
+[6] 		7 'Aechmophorus_clarkii',
+[7] 		8 'Aegolius_funereus',
+[8] 		9 'Platalea_ajaja',
+[9] 		10 'Aquila_chrysaetos',
+[10] 		11 'Asio_otus',
+[11] 		12 'Aythya_collaris',
+[12] 		13 'Bubo_virginianus',
+[13] 		14 'Caprimulgus_carolinensis ',
+[14] 		15 'Coracias_garrulus ',
+[15] 		16 'Cygnus_olor ',
+[16] 		17 'Columba_rupestris ',
+[17] 		18 'Cacatua_alba ',
+[18] 		19 'Centropus_milo ',
+[19] 		20 'Charadrius_dubius ',
+[20] 		21 'Chordeiles_minor ',
+[21] 		22 'Chlidonias_niger ',
+[22] 		23 'Circus_aeruginosus ',
+[23] 		24 'Crinifer_concolor ',
+[24] 		25 'Corvus_corax ',
+[25] 		26 'Coturnix_coturnix ',
+[26] 		27 'Dacelo_novaeguineae ',
+[27] 		28 'Ducula_rubricera ',
+[28] 		29 'Eolophus_roseicapillus ',
+[29] 		30 'Egretta_sacra ',
+[30] 		31 'Emberiza_schoeniclus ',
+[31] 		32 'Eudyptula_minor ',
+[32] 		33 'Falco_peregrinus ',
+[33] 		34 'Fregata_minor  ',
+[34] 		35 'Fulmarus_glacialoides ',
+[35] 		36 'Gavia_adamsii ',
+[36] 		37 'Gallicrex_cinerea ',
+[37] 		38 'Grus_canadensis ',
+[38] 		39 'Himantopus_himantopus ',
+[39] 		40 'Haliaeetus_leucocephalus ',
+[40] 		41 'Ixobrychus_eurhythmus ',
+[41] 		42 'Larus_argentatus ',
+[42] 		43 'Merops_apiaster ',
+[43] 		44 'Mergus_merganser ',
+[44] 		45 'Megapodius_freycinet ',
+[45] 		46 'Meleagris_gallopavo ',
+[46] 		47 'Oxyura_jamaicensis ',
+[47] 		48 'Podargus_strigoides ',
+[48] 		49 'Pandion_haliaetus ',
+[49] 		50 'Pelecanus_erythrorhynchus ',
+[50] 		51 'Perdix_perdix ',
+[51] 		52 'Pelecanoides_urinatrix ',
+[52] 		53 'Diomedea_immutabilis ',
+[53] 		54 'Phalacrocorax_olivaceus ',
+[54] 		55 'Plegadis_chihi ',
+[55] 		56 'Porphyrio_porphyrio ',
+[56] 		57 'Puffinus_pacificus ',
+[57] 		58 'Pygoscelis_antarctica ',
+[58] 		59 'Rynchops_niger ',
+[59] 		60 'Thalasseus_maximus ',
+[60] 		61 'Strix_occidentalis ',
+[61] 		62 'Stercorarius_pomarinus ',
+[62] 		63 'Tetrao_parvirostris ',
+[63] 		64 'Tyto_alba ',
+[64] 		65 'Tyrannus_tyrannus ',
+[65] 		66 'Vanellus_vanellus ',
+[66] 		67 'Brachyramphus_hypoleucos ',
+[67] 		68 'Fratercula_corniculata ',
+[68] 		69 'Uria_aalge ',
+[69] 		70 'Concornis_lacustris_MCCM_LH_1184 ',
+[70] 		71 'Enantiornithine_IVPP_V_17968 ';
+	TREE 'Default symmetrical+' = (((((((((((31:22.7,25:22.7):1.0,65:23.7):44.3,(29:14.6,18:14.6):53.4):1.0,33:69.0):5.0,((15:68.0,(43:67.0,(3:32.0,27:32.0):35.0):1.0):5.0,(((((40:27.9,6:27.9):0.6,10:28.5):1.0,23:29.5):20.5,49:50.0):22.0,(64:71.0,(8:54.0,(11:53.0,(13:31.0,61:31.0):22.0):1.0):17.0):1.0):1.0):1.0):9.0,(((((41:76.0,55:76.0):3.0,(((9:76.0,30:76.0):1.0,(54:59.0,34:59.0):18.0):1.0,50:78.0):1.0):1.0,((((57:31.0,52:31.0):1.0,35:32.0):24.0,53:56.0):7.0,(32:20.4,58:20.4):42.6):17.0):1.0,36:81.0):1.0,((21:16.3,14:16.3):60.7,(48:66.0,4:66.0):11.0):5.0):1.0):1.0,((((42:18.5,(22:17.5,(60:7.7,59:7.7):9.8):1.0):19.5,(67:37.0,((69:28.3,68:28.3):7.7,62:36.0):1.0):1.0):11.0,((66:46.0,20:46.0):2.0,39:48.0):1.0):22.0,((2:33.0,(37:32.0,56:32.0):1.0):28.0,38:61.0):10.0):13.0):1.0[&selected = on ],((19:74.0,24:74.0):1.0,(17:26.9,28:26.9):48.1):10.0):1.0,7:86.0):5.0,(((((12:15.4,(5:10.4,1:10.4):5.0):1.0,44:16.4):11.0,16:27.4):16.6,47:44.0):33.0,((((63:20.0,46:20.0):9.6,51:29.6):9.4,26:39.0):28.0,45:67.0):10.0):14.0):70.5,(70:39.1,71:47.3):1.0):1.0;
+
+END;
+
+
+Begin MESQUITE;
+		MESQUITESCRIPTVERSION 2;
+		TITLE AUTO;
+		tell ProjectCoordinator;
+		timeSaved 1767156795077;
+		getEmployee #mesquite.minimal.ManageTaxa.ManageTaxa;
+		tell It;
+			setID 0 1545358354492443027;
+		endTell;
+		getWindow;
+		tell It;
+			suppress;
+			setUniqueID 019b70e32f0d16;
+			setExplanationSize 0;
+			setAnnotationSize 0;
+			setFontIncAnnot 0;
+			setFontIncExp 0;
+			setSize 1536 737;
+			setLocation -7 -7;
+			setFont SanSerif;
+			setFontSize 10;
+			getToolPalette;
+			tell It;
+			endTell;
+		endTell;
+		getEmployee  #mesquite.io.InterpretFastaDNA.InterpretFastaDNA;
+		tell It;
+			includeGaps false;
+			simplifyTaxonName false;
+			convertMultStateToMissing true;
+			writeExcludedCharacters true;
+			uniqueSuffix '';
+		endTell;
+		getEmployee  #mesquite.io.InterpretFastaDNAByOTUID.InterpretFastaDNAByOTUID;
+		tell It;
+			includeGaps false;
+			simplifyTaxonName false;
+			convertMultStateToMissing true;
+			writeExcludedCharacters true;
+			uniqueSuffix '';
+		endTell;
+		getEmployee  #mesquite.io.InterpretFastaProtein.InterpretFastaProtein;
+		tell It;
+			includeGaps false;
+			simplifyTaxonName false;
+			convertMultStateToMissing true;
+			writeExcludedCharacters true;
+			uniqueSuffix '';
+		endTell;
+		getEmployee  #mesquite.io.InterpretFlippedFastaDNA.InterpretFlippedFastaDNA;
+		tell It;
+			includeGaps false;
+			simplifyTaxonName false;
+			convertMultStateToMissing true;
+			writeExcludedCharacters true;
+			uniqueSuffix '';
+		endTell;
+		getEmployee  #mesquite.chromaseq.ExportFastaDNAForGenBankTbl2Asn.ExportFastaDNAForGenBankTbl2Asn;
+		tell It;
+			includeGaps false;
+			simplifyTaxonName false;
+			convertMultStateToMissing true;
+			writeExcludedCharacters true;
+			uniqueSuffix '';
+		endTell;
+		getEmployee  #mesquite.chromaseq.ExportFastaDNAForSequin.ExportFastaDNAForSequin;
+		tell It;
+			includeGaps false;
+			simplifyTaxonName false;
+			convertMultStateToMissing true;
+			writeExcludedCharacters true;
+			uniqueSuffix '';
+		endTell;
+		getEmployee  #mesquite.minimal.ManageTaxa.ManageTaxa;
+		tell It;
+			showTaxa #1545358354492443027 #mesquite.lists.TaxonList.TaxonList;
+			tell It;
+				setTaxa #1545358354492443027;
+				getWindow;
+				tell It;
+					setTargetValue '';
+					setWandColumn -1;
+					newAssistant  #mesquite.lists.TaxonListCurrPartition.TaxonListCurrPartition;
+					setUniqueID 019b70e344f517;
+					setExplanationSize 30;
+					setAnnotationSize 20;
+					setFontIncAnnot 0;
+					setFontIncExp 0;
+					setSize 1436 665;
+					setLocation -7 -7;
+					setFont SanSerif;
+					setFontSize 10;
+					getToolPalette;
+					tell It;
+						setTool mesquite.lists.TaxonList.TaxonListWindow.ibeam;
+					endTell;
+					reviewColumnWidths;
+				endTell;
+				showWindow;
+				getEmployee #mesquite.lists.ColorTaxon.ColorTaxon;
+				tell It;
+					setColor Red;
+					removeColor off;
+				endTell;
+				getEmployee #mesquite.lists.TaxonListAnnotPanel.TaxonListAnnotPanel;
+				tell It;
+					togglePanel off;
+				endTell;
+			endTell;
+		endTell;
+		getEmployee  #mesquite.trees.BasicTreeWindowCoord.BasicTreeWindowCoord;
+		tell It;
+			makeTreeWindow #1545358354492443027  #mesquite.trees.BasicTreeWindowMaker.BasicTreeWindowMaker;
+			tell It;
+				suppressEPCResponse;
+				setTreeSource  #mesquite.trees.DefaultTrees.DefaultTrees;
+				setAssignedID 1799.1767126160992.5204562308716573957;
+				getTreeWindow;
+				tell It;
+					readUnsavedTreeBlock Temp1799.1767126160992.5204562308716573957;
+					setUniqueID 019b70ed638918;
+					setExplanationSize 30;
+					setAnnotationSize 20;
+					setFontIncAnnot 0;
+					setFontIncExp 0;
+					setSize 1436 665;
+					setLocation -7 -7;
+					setFont SanSerif;
+					setFontSize 10;
+					getToolPalette;
+					tell It;
+						setTool mesquite.trees.BranchLengthsAdjust.AdjustToolExtra.adjustor;
+					endTell;
+					setActive;
+					getTreeDrawCoordinator #mesquite.trees.BasicTreeDrawCoordinator.BasicTreeDrawCoordinator;
+				tell It;
+					suppress;
+					setTreeDrawer  #mesquite.trees.SquareLineTree.SquareLineTree;
+					tell It;
+						setNodeLocs #mesquite.trees.NodeLocsStandard.NodeLocsStandard;
+						tell It;
+							orientRight;
+							branchLengthsDisplay 1;
+							toggleScale on;
+							toggleBroadScale off;
+							toggleCenter on;
+							toggleEven on;
+							setFixedTaxonDistance 0;
+							setTaxonSqueeze 1.0;
+						endTell;
+						setEdgeWidth 3;
+						setSpotDiameter 18;
+						colorCirclesOnly false;
+						showEdgeLines on;
+						trianglesForCollapsed on;
+						showSpots off;
+					endTell;
+					setBackground White;
+					setBranchColor Black;
+					showNodeNumbers off;
+					showBranchColors on;
+					setSelectedTaxonHighlightMode 1;
+					desuppress;
+					getEmployee #mesquite.trees.BasicDrawTaxonNames.BasicDrawTaxonNames;
+					tell It;
+						setColor Black;
+						setTaxonNameStyler  #mesquite.trees.NoColorForTaxon.NoColorForTaxon;
+						toggleShadePartition off;
+						toggleShowFootnotes off;
+						toggleNodeLabels on;
+						toggleCenterNodeNames off;
+						toggleShowNames on;
+						namesAngle ?;
+					endTell;
+					getEmployee #mesquite.trees.CollapseCladeNameHighlight.CollapseCladeNameHighlight;
+					tell It;
+						setMode 5;
+					endTell;
+				endTell;
+					setTreeNumber 1;
+					pinToLastTree off;
+					setDrawingSizeMode 0;
+					toggleLegendFloat on;
+					scale 0;
+					toggleTextOnTree off;
+					togglePrintName off;
+					showWindow;
+				endTell;
+				desuppressEPCResponse;
+				getEmployee #mesquite.trees.TreeInfoValues.TreeInfoValues;
+				tell It;
+					panelOpen false;
+				endTell;
+				getEmployee #mesquite.genomic.ShowMatrixInTreeWindow.ShowMatrixInTreeWindow;
+				tell It;
+					chooseOrLink 0;
+					fieldWidth 0;
+					selectedOnly false;
+					showControlIcon true;
+					useTraceColors true;
+					showMatrix false;
+				endTell;
+				getEmployee #mesquite.trees.ColorBranches.ColorBranches;
+				tell It;
+					setColorRGB #ff0000;
+					removeColor off;
+				endTell;
+				getEmployee #mesquite.ornamental.BranchNotes.BranchNotes;
+				tell It;
+					setAlwaysOn off;
+				endTell;
+				getEmployee #mesquite.ornamental.NodeSpots.NodeSpots;
+				tell It;
+					showSpots on;
+					spotSize 8;
+					spotSizeSet false;
+					spotType 0;
+					spotColor #000000;
+					offset 0;
+				endTell;
+				getEmployee #mesquite.ornamental.ShowSynapomorphies.ShowSynapomorphies;
+				tell It;
+					show true;
+				endTell;
+				getEmployee #mesquite.ornamental.ColorTreeByPartition.ColorTreeByPartition;
+				tell It;
+					colorByPartition off;
+				endTell;
+			endTell;
+		endTell;
+		getWindow;
+		tell It;
+			setResourcesState false false 100;
+			findWindow 019b70ed638918;
+			tell It;
+				setAsFront;
+			endTell;
+			desuppress;
+		endTell;
+		endTell;
+end;
+
+

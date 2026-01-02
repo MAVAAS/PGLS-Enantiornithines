@@ -1,0 +1,20 @@
+"Dromaius_novaehollandiae"	"Anas_superciliosa"	"Eudyptula_minor"	"Pelecanus_conspicillatus"	"Phalacrocorax_varius"	"Haliaeetus_leucogaster"	"Corvus_mellori"	"Hirundo_neoxena"	"Coturnix_pectoralis"	"Calidris_ruficollis"	"Sterna_striata"	"Sturnus_vulgaris"	"Larus_pacificus"	"Plegadis_falcinellus"	"Anas_crecca"	"Rallus_aquaticus"	"Emberiza_schoeniclus"	"Concornis_lacustris_MCCM_LH_1184"	"Enantiornithine_IVPP_V_17968"
+"Dromaius_novaehollandiae"	161.5	53.5	52.5	52.5	52.5	52.5	52.5	52.5	53.5	52.5	52.5	52.5	52.5	52.5	53.5	52.5	52.5	0	0
+"Anas_superciliosa"	53.5	161.5	52.5	52.5	52.5	52.5	52.5	52.5	84.5	52.5	52.5	52.5	52.5	52.5	151	52.5	52.5	0	0
+"Eudyptula_minor"	52.5	52.5	161.5	95.5	95.5	82.5	82.5	82.5	52.5	84.5	84.5	82.5	84.5	92.5	52.5	83.5	82.5	0	0
+"Pelecanus_conspicillatus"	52.5	52.5	95.5	161.5	102.5	82.5	82.5	82.5	52.5	84.5	84.5	82.5	84.5	92.5	52.5	83.5	82.5	0	0
+"Phalacrocorax_varius"	52.5	52.5	95.5	102.5	161.5	82.5	82.5	82.5	52.5	84.5	84.5	82.5	84.5	92.5	52.5	83.5	82.5	0	0
+"Haliaeetus_leucogaster"	52.5	52.5	82.5	82.5	82.5	161.5	91.5	91.5	52.5	82.5	82.5	91.5	82.5	82.5	52.5	82.5	91.5	0	0
+"Corvus_mellori"	52.5	52.5	82.5	82.5	82.5	91.5	161.5	125.5	52.5	82.5	82.5	125.5	82.5	82.5	52.5	82.5	125.5	0	0
+"Hirundo_neoxena"	52.5	52.5	82.5	82.5	82.5	91.5	125.5	161.5	52.5	82.5	82.5	131.7	82.5	82.5	52.5	82.5	138.8	0	0
+"Coturnix_pectoralis"	53.5	84.5	52.5	52.5	52.5	52.5	52.5	52.5	161.5	52.5	52.5	52.5	52.5	52.5	84.5	52.5	52.5	0	0
+"Calidris_ruficollis"	52.5	52.5	84.5	84.5	84.5	82.5	82.5	82.5	52.5	161.5	85.5	82.5	85.5	84.5	52.5	83.5	82.5	0	0
+"Sterna_striata"	52.5	52.5	84.5	84.5	84.5	82.5	82.5	82.5	52.5	85.5	161.5	82.5	145	84.5	52.5	83.5	82.5	0	0
+"Sturnus_vulgaris"	52.5	52.5	82.5	82.5	82.5	91.5	125.5	131.7	52.5	82.5	82.5	161.5	82.5	82.5	52.5	82.5	131.7	0	0
+"Larus_pacificus"	52.5	52.5	84.5	84.5	84.5	82.5	82.5	82.5	52.5	85.5	145	82.5	161.5	84.5	52.5	83.5	82.5	0	0
+"Plegadis_falcinellus"	52.5	52.5	92.5	92.5	92.5	82.5	82.5	82.5	52.5	84.5	84.5	82.5	84.5	161.5	52.5	83.5	82.5	0	0
+"Anas_crecca"	53.5	151	52.5	52.5	52.5	52.5	52.5	52.5	84.5	52.5	52.5	52.5	52.5	52.5	161.5	52.5	52.5	0	0
+"Rallus_aquaticus"	52.5	52.5	83.5	83.5	83.5	82.5	82.5	82.5	52.5	83.5	83.5	82.5	83.5	83.5	52.5	161.5	82.5	0	0
+"Emberiza_schoeniclus"	52.5	52.5	82.5	82.5	82.5	91.5	125.5	138.8	52.5	82.5	82.5	131.7	82.5	82.5	52.5	82.5	161.5	0	0
+"Concornis_lacustris_MCCM_LH_1184"	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	40.1	1
+"Enantiornithine_IVPP_V_17968"	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	48.3

@@ -1,0 +1,287 @@
+#NEXUS
+[written Tue Dec 30 12:55:41 EST 2025 by Mesquite  version 4.02 (build 1109) at SENA/10.221.159.68]
+
+BEGIN TAXA;
+	TITLE Taxa;
+	DIMENSIONS NTAX=19;
+	TAXLABELS
+		'Dromaius_novaehollandiae' 'Anas_superciliosa' 'Eudyptula_minor' 'Pelecanus_conspicillatus' 'Phalacrocorax_varius' 'Haliaeetus_leucogaster' 'Corvus_mellori' 'Hirundo_neoxena' 'Coturnix_pectoralis' 'Calidris_ruficollis' 'Sterna_striata' 'Sturnus_vulgaris' 'Larus_pacificus' 'Plegadis_falcinellus' 'Anas_crecca' 'Rallus_aquaticus' 'Emberiza_schoeniclus' 'Concornis_lacustris_MCCM_LH_1184' 'Enantiornithine_IVPP_V_17968' 
+	;
+
+END;
+
+
+BEGIN TREES;
+	Title 'Trees from "untitled.trees.trees.nex"';
+	ID 019b70667f157;
+	LINK Taxa = Taxa;
+	TRANSLATE
+[0] 		1 'Dromaius_novaehollandiae',
+[1] 		2 'Anas_superciliosa',
+[2] 		3 'Eudyptula_minor',
+[3] 		4 'Pelecanus_conspicillatus',
+[4] 		5 'Phalacrocorax_varius',
+[5] 		6 'Haliaeetus_leucogaster',
+[6] 		7 'Corvus_mellori',
+[7] 		8 'Hirundo_neoxena',
+[8] 		9 'Coturnix_pectoralis',
+[9] 		10 'Calidris_ruficollis',
+[10] 		11 'Sterna_striata',
+[11] 		12 'Sturnus_vulgaris',
+[12] 		13 'Larus_pacificus',
+[13] 		14 'Plegadis_falcinellus',
+[14] 		15 'Anas_crecca',
+[15] 		16 'Rallus_aquaticus',
+[16] 		17 'Emberiza_schoeniclus',
+[17] 		18 'Concornis_lacustris_MCCM_LH_1184',
+[18] 		19 'Enantiornithine_IVPP_V_17968';
+	TREE 'Default symmetrical+' = (((((((8:22.7,17:22.7):7.1,12:29.8):6.2,7:36.0):34.0,6:70.0):9.0,(16:78.0,((10:76.0,(13:16.5,11:16.5):59.5):1.0,(14:69.0,(3:66.0,(4:59.0,5:59.0):7.0):3.0):8.0):1.0):1.0):30.0,(((15:10.5,2:10.5):66.5,9:77.0):31.0,1:108.0):1.0):52.5,(18:39.1,19:47.3):1.0);
+
+END;
+
+
+Begin MESQUITE;
+		MESQUITESCRIPTVERSION 2;
+		TITLE AUTO;
+		tell ProjectCoordinator;
+		timeSaved 1767117341432;
+		getEmployee #mesquite.minimal.ManageTaxa.ManageTaxa;
+		tell It;
+			setID 0 4773731008449842096;
+		endTell;
+		getWindow;
+		tell It;
+			suppress;
+			setUniqueID 019b70667e2813;
+			setExplanationSize 0;
+			setAnnotationSize 0;
+			setFontIncAnnot 0;
+			setFontIncExp 0;
+			setSize 1300 764;
+			setLocation 8 8;
+			setFont SanSerif;
+			setFontSize 10;
+			getToolPalette;
+			tell It;
+			endTell;
+		endTell;
+		getEmployee  #mesquite.io.InterpretFastaDNA.InterpretFastaDNA;
+		tell It;
+			includeGaps false;
+			simplifyTaxonName false;
+			convertMultStateToMissing true;
+			writeExcludedCharacters true;
+			uniqueSuffix '';
+		endTell;
+		getEmployee  #mesquite.io.InterpretFastaDNAByOTUID.InterpretFastaDNAByOTUID;
+		tell It;
+			includeGaps false;
+			simplifyTaxonName false;
+			convertMultStateToMissing true;
+			writeExcludedCharacters true;
+			uniqueSuffix '';
+		endTell;
+		getEmployee  #mesquite.io.InterpretFastaProtein.InterpretFastaProtein;
+		tell It;
+			includeGaps false;
+			simplifyTaxonName false;
+			convertMultStateToMissing true;
+			writeExcludedCharacters true;
+			uniqueSuffix '';
+		endTell;
+		getEmployee  #mesquite.io.InterpretFlippedFastaDNA.InterpretFlippedFastaDNA;
+		tell It;
+			includeGaps false;
+			simplifyTaxonName false;
+			convertMultStateToMissing true;
+			writeExcludedCharacters true;
+			uniqueSuffix '';
+		endTell;
+		getEmployee  #mesquite.chromaseq.ExportFastaDNAForGenBankTbl2Asn.ExportFastaDNAForGenBankTbl2Asn;
+		tell It;
+			includeGaps false;
+			simplifyTaxonName false;
+			convertMultStateToMissing true;
+			writeExcludedCharacters true;
+			uniqueSuffix '';
+		endTell;
+		getEmployee  #mesquite.chromaseq.ExportFastaDNAForSequin.ExportFastaDNAForSequin;
+		tell It;
+			includeGaps false;
+			simplifyTaxonName false;
+			convertMultStateToMissing true;
+			writeExcludedCharacters true;
+			uniqueSuffix '';
+		endTell;
+		getEmployee  #mesquite.minimal.ManageTaxa.ManageTaxa;
+		tell It;
+			showTaxa #4773731008449842096 #mesquite.lists.TaxonList.TaxonList;
+			tell It;
+				setTaxa #4773731008449842096;
+				getWindow;
+				tell It;
+					setTargetValue '';
+					setWandColumn -1;
+					newAssistant  #mesquite.lists.TaxonListCurrPartition.TaxonListCurrPartition;
+					setUniqueID 019b70667f6e14;
+					setExplanationSize 30;
+					setAnnotationSize 20;
+					setFontIncAnnot 0;
+					setFontIncExp 0;
+					setSize 1200 692;
+					setLocation 8 8;
+					setFont SanSerif;
+					setFontSize 10;
+					getToolPalette;
+					tell It;
+					endTell;
+					reviewColumnWidths;
+				endTell;
+				showWindow;
+				getEmployee #mesquite.lists.ColorTaxon.ColorTaxon;
+				tell It;
+					setColor Red;
+					removeColor off;
+				endTell;
+				getEmployee #mesquite.lists.TaxonListAnnotPanel.TaxonListAnnotPanel;
+				tell It;
+					togglePanel off;
+				endTell;
+			endTell;
+		endTell;
+		getEmployee  #mesquite.trees.BasicTreeWindowCoord.BasicTreeWindowCoord;
+		tell It;
+			makeTreeWindow #4773731008449842096  #mesquite.trees.BasicTreeWindowMaker.BasicTreeWindowMaker;
+			tell It;
+				suppressEPCResponse;
+				setTreeSource  #mesquite.trees.StoredTrees.StoredTrees;
+				tell It;
+					setTreeBlock 1;
+					setTreeBlockID 019b70667f157;
+					toggleUseWeights off;
+				endTell;
+				setAssignedID 1620.1767117324851.2865490482822943638;
+				getTreeWindow;
+				tell It;
+					setUniqueID 019b7066823615;
+					setExplanationSize 30;
+					setAnnotationSize 20;
+					setFontIncAnnot 0;
+					setFontIncExp 0;
+					setSize 1200 692;
+					setLocation 8 8;
+					setFont SanSerif;
+					setFontSize 10;
+					getToolPalette;
+					tell It;
+					endTell;
+					setActive;
+					getTreeDrawCoordinator #mesquite.trees.BasicTreeDrawCoordinator.BasicTreeDrawCoordinator;
+				tell It;
+					suppress;
+					setTreeDrawer  #mesquite.trees.SquareLineTree.SquareLineTree;
+					tell It;
+						setNodeLocs #mesquite.trees.NodeLocsStandard.NodeLocsStandard;
+						tell It;
+							orientRight;
+							branchLengthsDisplay 1;
+							toggleScale on;
+							toggleBroadScale off;
+							toggleCenter on;
+							toggleEven on;
+							setFixedTaxonDistance 0;
+							setTaxonSqueeze 1.0;
+						endTell;
+						setEdgeWidth 3;
+						setSpotDiameter 18;
+						colorCirclesOnly false;
+						showEdgeLines on;
+						trianglesForCollapsed on;
+						showSpots off;
+					endTell;
+					setBackground White;
+					setBranchColor Black;
+					showNodeNumbers off;
+					showBranchColors on;
+					setSelectedTaxonHighlightMode 1;
+					desuppress;
+					getEmployee #mesquite.trees.BasicDrawTaxonNames.BasicDrawTaxonNames;
+					tell It;
+						setColor Black;
+						setTaxonNameStyler  #mesquite.trees.NoColorForTaxon.NoColorForTaxon;
+						toggleShadePartition off;
+						toggleShowFootnotes off;
+						toggleNodeLabels on;
+						toggleCenterNodeNames off;
+						toggleShowNames on;
+						namesAngle ?;
+					endTell;
+					getEmployee #mesquite.trees.CollapseCladeNameHighlight.CollapseCladeNameHighlight;
+					tell It;
+						setMode 5;
+					endTell;
+				endTell;
+					setTreeNumber 1;
+					pinToLastTree off;
+					setDrawingSizeMode 0;
+					toggleLegendFloat on;
+					scale 0;
+					toggleTextOnTree off;
+					togglePrintName off;
+					showWindow;
+				endTell;
+				desuppressEPCResponse;
+				getEmployee #mesquite.trees.TreeInfoValues.TreeInfoValues;
+				tell It;
+					panelOpen false;
+				endTell;
+				getEmployee #mesquite.genomic.ShowMatrixInTreeWindow.ShowMatrixInTreeWindow;
+				tell It;
+					chooseOrLink 0;
+					fieldWidth 0;
+					selectedOnly false;
+					showControlIcon true;
+					useTraceColors true;
+					showMatrix false;
+				endTell;
+				getEmployee #mesquite.trees.ColorBranches.ColorBranches;
+				tell It;
+					setColorRGB #ff0000;
+					removeColor off;
+				endTell;
+				getEmployee #mesquite.ornamental.BranchNotes.BranchNotes;
+				tell It;
+					setAlwaysOn off;
+				endTell;
+				getEmployee #mesquite.ornamental.NodeSpots.NodeSpots;
+				tell It;
+					showSpots on;
+					spotSize 8;
+					spotSizeSet false;
+					spotType 0;
+					spotColor #000000;
+					offset 0;
+				endTell;
+				getEmployee #mesquite.ornamental.ShowSynapomorphies.ShowSynapomorphies;
+				tell It;
+					show true;
+				endTell;
+				getEmployee #mesquite.ornamental.ColorTreeByPartition.ColorTreeByPartition;
+				tell It;
+					colorByPartition off;
+				endTell;
+			endTell;
+		endTell;
+		getWindow;
+		tell It;
+			setResourcesState false false 100;
+			findWindow 019b7066823615;
+			tell It;
+				setAsFront;
+			endTell;
+			desuppress;
+		endTell;
+		endTell;
+end;
+
+
